@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const client = axios.create({
-  baseURL: (import.meta as any).env.VITE_BASE_URL,
+  baseURL: (import.meta as any).env.VITE_BASE_URI,
   headers: { 'Content-Type': 'application/json' },
 });
 

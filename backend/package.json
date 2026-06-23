@@ -3,10 +3,8 @@
   "version": "1.0.0",
   "main": "server.ts",
   "scripts": {
-    "dev": "ts-node-dev src/server.ts",
     "build": "tsc",
-    "start": "nodemon src/server.ts",
-    "start2": "NODE_ENV=development nodemon src/index.ts"
+    "dev": "nodemon src/server.ts"
   },
   "keywords": [],
   "author": "",
